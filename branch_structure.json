@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "dependabot/npm_and_yarn/server/braces-3.0.3",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "dependabot/npm_and_yarn/server/braces-3.0.3": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "dependabot/npm_and_yarn/server/braces-3.0.3",
+    "origin"
+  ]
+}
